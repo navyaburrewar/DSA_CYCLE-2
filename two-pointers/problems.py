@@ -15,7 +15,7 @@
 
 ## 	Reverse String  
 
-s=["n","a","w","a","y","i","i","e"]
+s=["n","a","w","a","y","i","k","e"]
 
 
 left=0
