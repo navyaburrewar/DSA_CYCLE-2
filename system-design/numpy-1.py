@@ -177,6 +177,6 @@ arr=np.array([[1,2,3,4],[4,5,6,7]])
 print(arr[1,1:4])
 print(arr[0,1:4])
 
-# output
+# output..
 # [5 6 7]
 # [2 3 4]
